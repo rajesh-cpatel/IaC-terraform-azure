@@ -2,5 +2,5 @@
 .vscode
 authentication.js
 node-modules
-notes /
+notes/
 **/* - todo.md
