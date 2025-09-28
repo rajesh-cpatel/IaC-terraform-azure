@@ -1,6 +1,3 @@
-.DS_Store
-.vscode
-authentication.js
 node-modules
 notes/
 **/*-todo.md
